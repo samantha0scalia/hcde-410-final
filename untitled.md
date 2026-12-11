@@ -1,7 +1,0 @@
-### Whose data, values, or perspectives does this project leave out?
-
-This project may leave out individuals who did not receive professional medical care for their health conditions. For example, individuals who experienced barriers to accessing healthcare may not have medical records documenting their symptoms, diagnosis, or treatment. It may also overlook individuals who prefer holistic or alternative approaches to healthcare rather than conventional medical intervention. Their experiences and perspectives may not be fully represented in the available datasets. 2018-2024
-
-### What does that mean for what the findings can and cannot say?
-
-The findings will not provide a completely comprehensive picture of gender and racial disparities in healthcare because not everyone's healthcare experiences are represented in the data. The analysis will be limited to the population-level health outcomes recorded in the datasets. While I can identify differences in heart disease mortality rates across demographic groups, I cannot determine whether individuals were misdiagnosed, denied treatment, unable to access healthcare, or lost their lives because of inadequate medical care. These experiences would require additional patient-level data and research.
