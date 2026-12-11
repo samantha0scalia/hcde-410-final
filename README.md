@@ -37,7 +37,7 @@ This project uses publicly available datasets from the CDC and NCHS.
    - Source: https://www.cdc.gov/cdi/
 
 2. **Historical CDC Cardiovascular Disease Mortality Dataset (2000–2019):** Used to examine historical and county-level cardiovascular mortality patterns.
-   - Source: [Insert the original dataset URL]
+   - Source: https://data.cdc.gov/Heart-Disease-Stroke-Prevention/Rates-and-Trends-in-Hypertension-related-Cardiovas/uc9k-vc2j/about_data
 
 3. **NCHS Heart Disease Mortality Dataset (2018–2024):** Used for the primary analysis comparing age-adjusted heart disease mortality rates across sex and racial and ethnic groups.
    - Source: https://catalog.data.gov/dataset/dqs-death-rates-for-heart-disease-by-sex-race-hispanic-origin-and-age-united-states-from-c
@@ -57,7 +57,6 @@ The main steps included:
 7. Calculating percentage changes in mortality rates from 2018 to 2024.
 8. Creating visualizations to communicate trends and disparities.
 
-The analysis uses descriptive comparisons and does not establish causal relationships or statistical significance.
 
 ## Key Findings
 
@@ -75,7 +74,6 @@ The analysis identified several patterns:
 - Jupyter Notebook
 - Pandas
 - Matplotlib
-- NumPy (if used in the notebook)
 
 ## How to Run the Project
 
